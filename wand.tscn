@@ -1,0 +1,20 @@
+[gd_scene load_steps=3 format=3 uid="uid://ds1q4ly7r7k71"]
+
+[ext_resource type="Script" uid="uid://b4cn7t4sxm8ny" path="res://wand.gd" id="1_jqpkh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3nmwl"]
+radius = 750.0
+
+[node name="Wand" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_jqpkh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+light_mask = 0
+shape = SubResource("CircleShape2D_3nmwl")
+
+[node name="Cooldown" type="Timer" parent="."]
+autostart = true
+
+[connection signal="timeout" from="Cooldown" to="." method="_on_cooldown_timeout"]

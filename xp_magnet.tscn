@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://d57cjxt1jsyd"]
+
+[ext_resource type="Texture2D" uid="uid://g18ao71tieyn" path="res://xp_magnet.png" id="1_7n2sk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7n2sk"]
+radius = 12.5
+
+[node name="xp_magnet" type="Area2D"]
+top_level = true
+collision_layer = 16
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_7n2sk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_7n2sk")

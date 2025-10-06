@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://deryxeruapo21"]
+
+[ext_resource type="Texture2D" uid="uid://cwvhocaenpbm4" path="res://kill_all.png" id="1_22n68"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_22n68"]
+radius = 12.5
+
+[node name="kill_all" type="Area2D"]
+top_level = true
+collision_layer = 32
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_22n68")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_22n68")
